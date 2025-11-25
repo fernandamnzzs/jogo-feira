@@ -1,0 +1,127 @@
+:root {
+  --lilas-claro:#f0e6ff ;
+  --lilas-medio: #d9c2ff;
+  --lilas-escuro: #8a6bd9;
+  --lilas-destaque: #6a4cbf;
+  --branco: #ffffff;
+  --cinza-claro: #f8f6ff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--lilas-claro);
+  color: var(--lilas-escuro);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  background: var(--branco);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(106, 76, 191, 0.2);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+h1 {
+  color: var(--lilas-destaque);
+  margin-bottom: 12px;
+  font-size: 2rem;
+}
+
+#palavra-exibida {
+  font-size: 2.2rem;
+  margin: 25px 0;
+  color: var(--lilas-destaque);
+  font-weight: bold;
+}
+
+input {
+  font-size: 1.15rem;
+  padding: 12px;
+  width: 90%;
+  max-width: 320px;
+  border: 2px solid var(--lilas-medio);
+  border-radius: 10px;
+  background: var(--cinza-claro);
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--lilas-destaque);
+}
+
+#acerto {
+  color: #2e8b57;
+}
+
+.erro {
+  color: #c24d4d;
+}
+
+.oculto {
+  display: none;
+}
+
+
+.tela-vitoria {
+  background: var(--branco);
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(106, 76, 191, 0.25);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+  animation: aparecer 0.5s ease forwards;
+}
+
+.tela-vitoria h1 {
+  color: var(--lilas-destaque);
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+}
+
+.tela-vitoria h2 {
+  font-size: 1.7rem;
+  color: var(--lilas-escuro);
+  margin-bottom: 25px;
+}
+
+
+#btn-reiniciar {
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  background: var(--lilas-destaque);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btn-reiniciar:hover {
+  background: var(--lilas-escuro);
+}
+
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

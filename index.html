@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Palavra Invertida</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div class="container" id="tela-jogo">
+    <h1>Palavra Invertida</h1>
+    <p>Digite a palavra original (ou deixe como está, se já estiver certa!)</p>
+
+    <div id="palavra-exibida">carregando...</div>
+
+    <input type="text" id="resposta" placeholder="Sua resposta" autocomplete="off" autofocus>
+
+    <div id="feedback"></div>
+
+    <p class="info">Pontos: <span id="pontos">0</span> |
+      Tempo: <span id="tempo">10</span>s
+    </p>
+  </div>
+
+ 
+  <div id="tela-vitoria" class="tela-vitoria oculto">
+    <h1>Parabéns, você venceu! </h1>
+    <h2>#VemSerInfor</h2>
+
+    
+    <button id="btn-reiniciar">Jogar Novamente</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
